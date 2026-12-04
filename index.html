@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#167a3b">
+  <meta name="description" content="Helping Hands connects people who need help with people ready to help.">
+  <title>Helping Hands</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Helping Hands home"><span class="brand-icon">🤝</span><span>Helping Hands</span></a>
+    <div class="top-actions"><span id="user-email" class="user-email"></span><button id="header-account" class="button button-light hidden">Account</button></div>
+  </header>
+  <main id="app" class="main" aria-live="polite">
+    <section class="loading-panel"><div class="spinner"></div><p>Loading Helping Hands…</p></section>
+  </main>
+  <nav id="bottom-nav" class="bottom-nav hidden" aria-label="Main navigation">
+    <button data-page="home"><span>⌂</span>Home</button>
+    <button data-page="helpers"><span>👥</span>Helpers</button>
+    <button data-page="account"><span>👤</span>Account</button>
+  </nav>
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
